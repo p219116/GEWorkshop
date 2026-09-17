@@ -382,7 +382,7 @@ PDF 문서와 UI 스크린샷 이미지를 소스로 업로드하여 Canvas 사�
 
 3. 프리뷰 테스트 창에 뉴스 기사 링크를 붙여넣어 결과를 테스트합니다.
    ```markdown
-   이 뉴스 링크로 소셜 미디어 게시물을 만들어줘: https://www.sidae.com/article/2026090410205240078
+   이 뉴스 링크로 소셜 미디어 게시물을 만들어줘: https://www.m-i.kr/news/articleView.html?idxno=1413926
    ```
 
    | 프리뷰 테스트 | 출력 화면 |
